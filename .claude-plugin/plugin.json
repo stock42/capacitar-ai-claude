@@ -1,0 +1,10 @@
+{
+  "name": "capacitar-ai",
+  "displayName": "Capacitar.ai",
+  "version": "1.1.0",
+  "description": "Administrá tu campus de Capacitar.ai conversando: cursos, alumnos, cupones y ventas, con tu propio usuario y tus permisos.",
+  "author": { "name": "Capacitar.ai", "email": "info@capacitar.ai", "url": "https://capacitar.ai" },
+  "homepage": "https://capacitar.ai/mcp",
+  "license": "MIT",
+  "keywords": ["cursos", "campus", "educación", "capacitación", "lms"]
+}
